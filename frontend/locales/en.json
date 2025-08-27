@@ -1,0 +1,265 @@
+{
+  "app": {
+    "title": "Expense Sharing App"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "groups": "Groups",
+    "expenses": "Expenses",
+    "users": "Users"
+  },
+  "dashboard": {
+    "title": "Dashboard",
+    "subtitle": "Overview of your expenses and groups",
+    "total_groups": "Total Groups",
+    "total_expenses": "Total Expenses",
+    "your_balance": "Your Balance",
+    "recent_activity": "Recent Activity",
+    "no_activity": "No recent activity"
+  },
+  "groups": {
+    "title": "Groups",
+    "create_new": "Create New Group",
+    "create_group": "Create Group",
+    "edit_group": "Edit Group",
+    "name": "Group Name",
+    "description": "Description",
+    "currency": "Currency",
+    "members": "Members",
+    "member_count": "members",
+    "created_by": "Created by",
+    "created_at": "Created",
+    "no_groups": "No groups found. Create your first group to get started!",
+    "view_details": "View Details",
+    "edit": "Edit",
+    "delete": "Delete",
+    "add_member": "Add Member",
+    "remove_member": "Remove Member",
+    "confirm_delete": "Are you sure you want to delete this group? This action cannot be undone.",
+    "group_deleted": "Group deleted successfully",
+    "group_created": "Group created successfully",
+    "group_updated": "Group updated successfully",
+    "member_added": "Member added successfully",
+    "member_removed": "Member removed successfully"
+  },
+  "expenses": {
+    "title": "Expenses",
+    "add_new": "Add New Expense",
+    "add_expense": "Add Expense",
+    "edit_expense": "Edit Expense",
+    "description": "Description",
+    "amount": "Amount",
+    "currency": "Currency",
+    "paid_by": "Paid By",
+    "group": "Group",
+    "select_group": "Select a group",
+    "select_member": "Select a member",
+    "all_groups": "All Groups",
+    "split_equally": "Split Equally",
+    "your_share": "Your Share",
+    "no_expenses": "No expenses found. Add your first expense to get started!",
+    "view_splits": "View Splits",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm_delete": "Are you sure you want to delete this expense? This action cannot be undone.",
+    "expense_deleted": "Expense deleted successfully",
+    "expense_created": "Expense created successfully",
+    "expense_updated": "Expense updated successfully",
+    "total_amount": "Total Amount",
+    "split_between": "Split between {{count}} members",
+    "split_details": "Split Details",
+    "expense_details": "Expense Details",
+    "group_details": "Group Details",
+    "user_details": "User Details"
+  },
+  "users": {
+    "title": "Users",
+    "add_new": "Add New User",
+    "add_user": "Add User",
+    "edit_user": "Edit User",
+    "name": "Name",
+    "email": "Email",
+    "joined": "Joined",
+    "groups_count": "Groups",
+    "balance": "Balance",
+    "no_users": "No users found. Add your first user to get started!",
+    "view_profile": "View Profile",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm_delete": "Are you sure you want to delete this user? This action cannot be undone.",
+    "user_deleted": "User deleted successfully",
+    "user_created": "User created successfully",
+    "user_updated": "User updated successfully",
+    "recent_expenses": "Recent Expenses",
+    "total_paid": "Total Paid",
+    "total_owes": "Total Owes",
+    "net_balance": "Net Balance"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "edit": "Edit",
+    "delete": "Delete",
+    "close": "Close",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "actions": "Actions",
+    "details": "Details",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "select_all": "Select All",
+    "clear_all": "Clear All",
+    "no_results": "No results found",
+    "error": "Error",
+    "success": "Success",
+    "warning": "Warning",
+    "info": "Information"
+  },
+  "currency": {
+    "usd": "US Dollar",
+    "eur": "Euro",
+    "gbp": "British Pound",
+    "jpy": "Japanese Yen",
+    "cad": "Canadian Dollar",
+    "aud": "Australian Dollar",
+    "chf": "Swiss Franc",
+    "cny": "Chinese Yuan",
+    "sek": "Swedish Krona",
+    "nzd": "New Zealand Dollar",
+    "mxn": "Mexican Peso",
+    "sgd": "Singapore Dollar",
+    "hkd": "Hong Kong Dollar",
+    "nok": "Norwegian Krone",
+    "krw": "South Korean Won",
+    "try": "Turkish Lira",
+    "rub": "Russian Ruble",
+    "inr": "Indian Rupee",
+    "brl": "Brazilian Real",
+    "zar": "South African Rand",
+    "ars": "Argentine Peso",
+    "clp": "Chilean Peso",
+    "cop": "Colombian Peso",
+    "pen": "Peruvian Sol",
+    "uyu": "Uruguayan Peso"
+  },
+  "validation": {
+    "required": "This field is required",
+    "email": "Please enter a valid email address",
+    "min_length": "Must be at least {{min}} characters",
+    "max_length": "Must be no more than {{max}} characters",
+    "positive_number": "Must be a positive number",
+    "invalid_format": "Invalid format"
+  },
+  "errors": {
+    "network": "Network error. Please check your connection and try again.",
+    "server": "Server error. Please try again later.",
+    "not_found": "The requested resource was not found.",
+    "unauthorized": "You are not authorized to perform this action.",
+    "validation": "Please check your input and try again.",
+    "unknown": "An unexpected error occurred. Please try again."
+  },
+  "balance": {
+    "you_owe": "You owe",
+    "owes_you": "owes you",
+    "settled_up": "Settled up",
+    "total_balance": "Total Balance",
+    "group_balances": "Group Balances",
+    "settle_up": "Settle Up",
+    "payment_history": "Payment History"
+  },
+  "themes": {
+    "light": "Light Mode",
+    "dark": "Dark Mode",
+    "vibrant": "Vibrant Mode"
+  },
+  "accessibility": {
+    "skip_to_content": "Skip to main content",
+    "main_navigation": "Main navigation",
+    "close_modal": "Close modal",
+    "open_menu": "Open menu",
+    "close_menu": "Close menu",
+    "toggle_theme": "Toggle theme",
+    "change_language": "Change language",
+    "select_currency": "Select currency"
+  },
+  "landing": {
+    "title": "Expense Sharing App - Share, organize, and simplify your expenses",
+    "hero": {
+      "title": "Share, organize, and simplify your expenses in one place",
+      "subtitle": "",
+      "cta": "Get Started",
+      "learn_more": "Learn More",
+      "image_text": "Share moments, split expenses",
+      "image_text2": "Celebrate worry-free"
+    },
+    "features": {
+      "title": "Everything you need to manage shared expenses",
+      "subtitle": "With a clean, modern, and accessible interface, managing shared finances has never been easier.",
+      "currencies": {
+        "title": "All world currencies",
+        "description": "Choose your preferred one and keep track no matter where you are."
+      },
+      "groups": {
+        "title": "Create groups",
+        "description": "Invite friends, family, or colleagues and manage shared expenses together."
+      },
+      "crud": {
+        "title": "Full CRUD",
+        "description": "Add, edit, or delete groups and expenses anytime."
+      },
+      "themes": {
+        "title": "Visual customization",
+        "description": "Switch between light, dark, or vibrant mode with one click in the top-right corner."
+      },
+      "multilang": {
+        "title": "Multilanguage",
+        "description": "Available in Spanish and English for your convenience."
+      },
+      "responsive": {
+        "title": "Responsive design",
+        "description": "Works perfectly on computers, tablets, and mobile devices."
+      }
+    },
+    "how_it_works": {
+      "title": "How it works?",
+      "subtitle": "In just 3 simple steps you'll have your expenses organized",
+      "step1": {
+        "title": "Create a group",
+        "description": "Invite the people you'll share expenses with"
+      },
+      "step2": {
+        "title": "Add expenses",
+        "description": "Record each expense and the app will split it automatically"
+      },
+      "step3": {
+        "title": "Keep the balance",
+        "description": "See who owes what and keep accounts clear"
+      }
+    },
+    "cta": {
+      "title": "Ready to simplify your shared expenses?",
+      "subtitle": "Join thousands of users who already organize their finances intelligently",
+      "button": "Start for free"
+    },
+    "footer": {
+      "description": "The simplest way to split expenses with friends and family.",
+      "product": "Product",
+      "app": "App",
+      "features": "Features",
+      "pricing": "Pricing",
+      "support": "Support",
+      "help": "Help",
+      "contact": "Contact",
+      "faq": "FAQ",
+      "social": "Follow us",
+      "copyright": "© 2024 Expense Sharing App. All rights reserved."
+    }
+  }
+}

@@ -1,0 +1,265 @@
+{
+  "app": {
+    "title": "App de Gastos Compartidos"
+  },
+  "nav": {
+    "home": "Inicio",
+    "dashboard": "Panel",
+    "groups": "Grupos",
+    "expenses": "Gastos",
+    "users": "Usuarios"
+  },
+  "dashboard": {
+    "title": "Panel de Control",
+    "subtitle": "Resumen de tus gastos y grupos",
+    "total_groups": "Total de Grupos",
+    "total_expenses": "Total de Gastos",
+    "your_balance": "Tu Balance",
+    "recent_activity": "Actividad Reciente",
+    "no_activity": "Sin actividad reciente"
+  },
+  "groups": {
+    "title": "Grupos",
+    "create_new": "Crear Nuevo Grupo",
+    "create_group": "Crear Grupo",
+    "edit_group": "Editar Grupo",
+    "name": "Nombre del Grupo",
+    "description": "Descripción",
+    "currency": "Moneda",
+    "members": "Miembros",
+    "member_count": "miembros",
+    "created_by": "Creado por",
+    "created_at": "Creado",
+    "no_groups": "No se encontraron grupos. ¡Crea tu primer grupo para comenzar!",
+    "view_details": "Ver Detalles",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "add_member": "Agregar Miembro",
+    "remove_member": "Quitar Miembro",
+    "confirm_delete": "¿Estás seguro de que quieres eliminar este grupo? Esta acción no se puede deshacer.",
+    "group_deleted": "Grupo eliminado exitosamente",
+    "group_created": "Grupo creado exitosamente",
+    "group_updated": "Grupo actualizado exitosamente",
+    "member_added": "Miembro agregado exitosamente",
+    "member_removed": "Miembro removido exitosamente"
+  },
+  "expenses": {
+    "title": "Gastos",
+    "add_new": "Agregar Nuevo Gasto",
+    "add_expense": "Agregar Gasto",
+    "edit_expense": "Editar Gasto",
+    "description": "Descripción",
+    "amount": "Cantidad",
+    "currency": "Moneda",
+    "paid_by": "Pagado por",
+    "group": "Grupo",
+    "select_group": "Selecciona un grupo",
+    "select_member": "Selecciona un miembro",
+    "all_groups": "Todos los Grupos",
+    "split_equally": "Dividir Igualmente",
+    "your_share": "Tu Parte",
+    "no_expenses": "No se encontraron gastos. ¡Agrega tu primer gasto para comenzar!",
+    "view_splits": "Ver División",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "confirm_delete": "¿Estás seguro de que quieres eliminar este gasto? Esta acción no se puede deshacer.",
+    "expense_deleted": "Gasto eliminado exitosamente",
+    "expense_created": "Gasto creado exitosamente",
+    "expense_updated": "Gasto actualizado exitosamente",
+    "total_amount": "Cantidad Total",
+    "split_between": "Dividido entre {{count}} miembros",
+    "split_details": "Detalles de División",
+    "expense_details": "Detalles del Gasto",
+    "group_details": "Detalles del Grupo",
+    "user_details": "Detalles del Usuario"
+  },
+  "users": {
+    "title": "Usuarios",
+    "add_new": "Agregar Nuevo Usuario",
+    "add_user": "Agregar Usuario",
+    "edit_user": "Editar Usuario",
+    "name": "Nombre",
+    "email": "Correo Electrónico",
+    "joined": "Se Unió",
+    "groups_count": "Grupos",
+    "balance": "Balance",
+    "no_users": "No se encontraron usuarios. ¡Agrega tu primer usuario para comenzar!",
+    "view_profile": "Ver Perfil",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "confirm_delete": "¿Estás seguro de que quieres eliminar este usuario? Esta acción no se puede deshacer.",
+    "user_deleted": "Usuario eliminado exitosamente",
+    "user_created": "Usuario creado exitosamente",
+    "user_updated": "Usuario actualizado exitosamente",
+    "recent_expenses": "Gastos Recientes",
+    "total_paid": "Total Pagado",
+    "total_owes": "Total Debe",
+    "net_balance": "Balance Neto"
+  },
+  "common": {
+    "loading": "Cargando...",
+    "save": "Guardar",
+    "cancel": "Cancelar",
+    "edit": "Editar",
+    "delete": "Eliminar",
+    "close": "Cerrar",
+    "confirm": "Confirmar",
+    "yes": "Sí",
+    "no": "No",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "actions": "Acciones",
+    "details": "Detalles",
+    "back": "Atrás",
+    "next": "Siguiente",
+    "previous": "Anterior",
+    "select_all": "Seleccionar Todo",
+    "clear_all": "Limpiar Todo",
+    "no_results": "No se encontraron resultados",
+    "error": "Error",
+    "success": "Éxito",
+    "warning": "Advertencia",
+    "info": "Información"
+  },
+  "currency": {
+    "usd": "Dólar Estadounidense",
+    "eur": "Euro",
+    "gbp": "Libra Esterlina",
+    "jpy": "Yen Japonés",
+    "cad": "Dólar Canadiense",
+    "aud": "Dólar Australiano",
+    "chf": "Franco Suizo",
+    "cny": "Yuan Chino",
+    "sek": "Corona Sueca",
+    "nzd": "Dólar Neozelandés",
+    "mxn": "Peso Mexicano",
+    "sgd": "Dólar de Singapur",
+    "hkd": "Dólar de Hong Kong",
+    "nok": "Corona Noruega",
+    "krw": "Won Surcoreano",
+    "try": "Lira Turca",
+    "rub": "Rublo Ruso",
+    "inr": "Rupia India",
+    "brl": "Real Brasileño",
+    "zar": "Rand Sudafricano",
+    "ars": "Peso Argentino",
+    "clp": "Peso Chileno",
+    "cop": "Peso Colombiano",
+    "pen": "Sol Peruano",
+    "uyu": "Peso Uruguayo"
+  },
+  "validation": {
+    "required": "Este campo es obligatorio",
+    "email": "Por favor ingresa una dirección de correo válida",
+    "min_length": "Debe tener al menos {{min}} caracteres",
+    "max_length": "No debe tener más de {{max}} caracteres",
+    "positive_number": "Debe ser un número positivo",
+    "invalid_format": "Formato inválido"
+  },
+  "errors": {
+    "network": "Error de red. Por favor verifica tu conexión e intenta de nuevo.",
+    "server": "Error del servidor. Por favor intenta más tarde.",
+    "not_found": "El recurso solicitado no fue encontrado.",
+    "unauthorized": "No estás autorizado para realizar esta acción.",
+    "validation": "Por favor verifica tu información e intenta de nuevo.",
+    "unknown": "Ocurrió un error inesperado. Por favor intenta de nuevo."
+  },
+  "balance": {
+    "you_owe": "Debes",
+    "owes_you": "te debe",
+    "settled_up": "Saldado",
+    "total_balance": "Balance Total",
+    "group_balances": "Balances por Grupo",
+    "settle_up": "Saldar",
+    "payment_history": "Historial de Pagos"
+  },
+  "themes": {
+    "light": "Modo Claro",
+    "dark": "Modo Oscuro",
+    "vibrant": "Modo Vibrante"
+  },
+  "accessibility": {
+    "skip_to_content": "Saltar al contenido principal",
+    "main_navigation": "Navegación principal",
+    "close_modal": "Cerrar modal",
+    "open_menu": "Abrir menú",
+    "close_menu": "Cerrar menú",
+    "toggle_theme": "Cambiar tema",
+    "change_language": "Cambiar idioma",
+    "select_currency": "Seleccionar moneda"
+  },
+  "landing": {
+    "title": "App de Gastos Compartidos - Comparte, organiza y simplifica tus gastos",
+    "hero": {
+      "title": "Comparte, organiza y simplifica tus gastos en un solo lugar",
+      "subtitle": "",
+      "cta": "Empieza ahora",
+      "learn_more": "Conoce más",
+      "image_text": "Comparte momentos, divide gastos",
+      "image_text2": "Celebra sin preocupaciones"
+    },
+    "features": {
+      "title": "Todo lo que necesitas para gestionar gastos compartidos",
+      "subtitle": "Con una interfaz simple, moderna y accesible, administrar tus finanzas compartidas nunca fue tan fácil.",
+      "currencies": {
+        "title": "Todas las monedas del mundo",
+        "description": "Elige la que prefieras y mantén tus cuentas claras sin importar dónde estés."
+      },
+      "groups": {
+        "title": "Crea grupos",
+        "description": "Invita a amigos, familiares o compañeros y lleva el control de los gastos compartidos."
+      },
+      "crud": {
+        "title": "CRUD completo",
+        "description": "Agrega, edita o elimina grupos y gastos en cualquier momento."
+      },
+      "themes": {
+        "title": "Personalización visual",
+        "description": "Cambia entre modo claro, oscuro o vibrante con un solo clic en la esquina superior derecha."
+      },
+      "multilang": {
+        "title": "Multilenguaje",
+        "description": "Disponible en español e inglés para mayor comodidad."
+      },
+      "responsive": {
+        "title": "Diseño responsivo",
+        "description": "Funciona perfectamente en computadoras, tablets y móviles."
+      }
+    },
+    "how_it_works": {
+      "title": "¿Cómo funciona?",
+      "subtitle": "En solo 3 pasos simples tendrás tus gastos organizados",
+      "step1": {
+        "title": "Crea un grupo",
+        "description": "Invita a las personas con las que compartirás gastos"
+      },
+      "step2": {
+        "title": "Agrega gastos",
+        "description": "Registra cada gasto y la aplicación lo dividirá automáticamente"
+      },
+      "step3": {
+        "title": "Mantén el balance",
+        "description": "Ve quién debe qué y mantén las cuentas claras"
+      }
+    },
+    "cta": {
+      "title": "¿Listo para simplificar tus gastos compartidos?",
+      "subtitle": "Únete a miles de usuarios que ya organizan sus finanzas de manera inteligente",
+      "button": "Comenzar gratis"
+    },
+    "footer": {
+      "description": "La forma más simple de dividir gastos con amigos y familia.",
+      "product": "Producto",
+      "app": "Aplicación",
+      "features": "Características",
+      "pricing": "Precios",
+      "support": "Soporte",
+      "help": "Ayuda",
+      "contact": "Contacto",
+      "faq": "FAQ",
+      "social": "Síguenos",
+      "copyright": "© 2024 Expense Sharing App. Todos los derechos reservados."
+    }
+  }
+}

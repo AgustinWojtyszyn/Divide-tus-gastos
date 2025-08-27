@@ -1,0 +1,334 @@
+/* Theme Variables */
+
+/* Light Theme */
+.theme-light {
+    --primary-color: #3b82f6;
+    --primary-hover: #2563eb;
+    --primary-light: rgba(59, 130, 246, 0.1);
+    --secondary-color: #f8fafc;
+    --bg-color: #ffffff;
+    --card-bg: #ffffff;
+    --header-bg: rgba(255, 255, 255, 0.8);
+    --input-bg: #ffffff;
+    --text-color: #1f2937;
+    --text-muted: #6b7280;
+    --border-color: #e5e7eb;
+    --hover-bg: #f3f4f6;
+    --danger-color: #ef4444;
+    --danger-hover: #dc2626;
+    --danger-light: rgba(239, 68, 68, 0.1);
+    --success-color: #10b981;
+    --success-light: rgba(16, 185, 129, 0.1);
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+/* Dark Theme */
+.theme-dark {
+    --primary-color: #60a5fa;
+    --primary-hover: #3b82f6;
+    --primary-light: rgba(96, 165, 250, 0.1);
+    --secondary-color: #374151;
+    --bg-color: #111827;
+    --card-bg: #1f2937;
+    --header-bg: rgba(31, 41, 55, 0.8);
+    --input-bg: #374151;
+    --text-color: #f9fafb;
+    --text-muted: #9ca3af;
+    --border-color: #374151;
+    --hover-bg: #374151;
+    --danger-color: #f87171;
+    --danger-hover: #ef4444;
+    --danger-light: rgba(248, 113, 113, 0.1);
+    --success-color: #34d399;
+    --success-light: rgba(52, 211, 153, 0.1);
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.3), 0 2px 4px -1px rgba(0, 0, 0, 0.2);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.3), 0 4px 6px -2px rgba(0, 0, 0, 0.2);
+}
+
+/* Vibrant Theme */
+.theme-vibrant {
+    --primary-color: #e11d48;
+    --primary-hover: #be185d;
+    --primary-light: rgba(225, 29, 72, 0.15);
+    --secondary-color: #64748b;
+    --bg-color: linear-gradient(135deg, #1e293b 0%, #334155 50%, #475569 100%);
+    --card-bg: rgba(30, 41, 59, 0.85);
+    --header-bg: rgba(15, 23, 42, 0.9);
+    --input-bg: rgba(51, 65, 85, 0.8);
+    --text-color: #f1f5f9;
+    --text-muted: #94a3b8;
+    --border-color: rgba(225, 29, 72, 0.3);
+    --hover-bg: rgba(225, 29, 72, 0.15);
+    --danger-color: #f97316;
+    --danger-hover: #ea580c;
+    --danger-light: rgba(249, 115, 22, 0.15);
+    --success-color: #10b981;
+    --success-light: rgba(16, 185, 129, 0.15);
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.3);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.4), 0 2px 4px -1px rgba(0, 0, 0, 0.3);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.4), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+}
+
+/* Vibrant theme specific styles */
+.theme-vibrant body {
+    background: linear-gradient(135deg, #1e293b 0%, #334155 50%, #475569 100%);
+    background-attachment: fixed;
+    min-height: 100vh;
+}
+
+.theme-vibrant .header {
+    background: rgba(15, 23, 42, 0.9);
+    backdrop-filter: blur(20px);
+    border-bottom: 1px solid rgba(225, 29, 72, 0.3);
+}
+
+.theme-vibrant .logo h1 {
+    background: linear-gradient(45deg, #e11d48, #f59e0b, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800;
+}
+
+.theme-vibrant .nav-link {
+    color: #f1f5f9;
+    backdrop-filter: blur(10px);
+}
+
+.theme-vibrant .nav-link:hover {
+    background: rgba(225, 29, 72, 0.2);
+    color: #fbbf24;
+}
+
+.theme-vibrant .nav-link.active {
+    background: linear-gradient(45deg, #e11d48, #f59e0b);
+    color: white;
+    box-shadow: 0 4px 15px rgba(225, 29, 72, 0.4);
+}
+
+.theme-vibrant .dashboard-card {
+    background: rgba(30, 41, 59, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(225, 29, 72, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.theme-vibrant .dashboard-number {
+    background: linear-gradient(45deg, #e11d48, #f59e0b, #10b981);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    font-weight: 800;
+}
+
+.theme-vibrant .card {
+    background: rgba(30, 41, 59, 0.85);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(225, 29, 72, 0.3);
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+}
+
+.theme-vibrant .btn-primary {
+    background: linear-gradient(45deg, #e11d48, #f59e0b);
+    border: none;
+    position: relative;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(225, 29, 72, 0.4);
+}
+
+.theme-vibrant .btn-primary::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.5s;
+}
+
+.theme-vibrant .btn-primary:hover::before {
+    left: 100%;
+}
+
+.theme-vibrant .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(225, 29, 72, 0.6);
+}
+
+.theme-vibrant .modal-content {
+    background: rgba(30, 41, 59, 0.95);
+    backdrop-filter: blur(20px);
+    border: 1px solid rgba(225, 29, 72, 0.3);
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.5);
+}
+
+.theme-vibrant .form-group input:focus,
+.theme-vibrant .form-group select:focus,
+.theme-vibrant .form-group textarea:focus {
+    border-color: #e11d48;
+    box-shadow: 0 0 0 3px rgba(225, 29, 72, 0.3);
+    background: rgba(51, 65, 85, 0.9);
+}
+
+.theme-vibrant .form-group input,
+.theme-vibrant .form-group select,
+.theme-vibrant .form-group textarea {
+    background: rgba(51, 65, 85, 0.8);
+    color: #f1f5f9;
+    border-color: rgba(225, 29, 72, 0.2);
+}
+
+.theme-vibrant .form-group label {
+    color: #f1f5f9;
+    font-weight: 600;
+}
+
+/* Theme transition animations */
+.theme-light,
+.theme-dark,
+.theme-vibrant {
+    transition: all 0.3s ease;
+}
+
+.theme-light *,
+.theme-dark *,
+.theme-vibrant * {
+    transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* Special effects for vibrant theme */
+.theme-vibrant .dashboard-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 20px 25px -5px rgba(139, 92, 246, 0.3), 0 10px 10px -5px rgba(139, 92, 246, 0.2);
+}
+
+.theme-vibrant .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 20px -5px rgba(139, 92, 246, 0.2), 0 8px 8px -5px rgba(139, 92, 246, 0.1);
+}
+
+/* Animated gradient backgrounds for vibrant theme */
+@keyframes gradientShift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+/* Apply animation to primary buttons */
+.theme-vibrant .btn-primary {
+    background: linear-gradient(-45deg, #e11d48, #f59e0b, #10b981, #3b82f6) !important;
+    background-size: 400% 400%;
+    animation: gradientShift 4s ease infinite;
+}
+
+/* Additional vibrant theme enhancements */
+.theme-vibrant .dashboard-card:hover {
+    transform: translateY(-5px) scale(1.02);
+    box-shadow: 0 20px 40px rgba(225, 29, 72, 0.3), 0 10px 20px rgba(0, 0, 0, 0.4);
+    border-color: rgba(225, 29, 72, 0.5);
+}
+
+.theme-vibrant .card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 30px rgba(225, 29, 72, 0.2), 0 8px 16px rgba(0, 0, 0, 0.3);
+    border-color: rgba(225, 29, 72, 0.4);
+}
+
+.theme-vibrant .btn-secondary {
+    background: rgba(100, 116, 139, 0.8);
+    color: #f1f5f9;
+    border: 1px solid rgba(225, 29, 72, 0.3);
+}
+
+.theme-vibrant .btn-secondary:hover {
+    background: rgba(100, 116, 139, 1);
+    border-color: rgba(225, 29, 72, 0.5);
+    transform: translateY(-1px);
+}
+
+.theme-vibrant .btn-danger {
+    background: linear-gradient(45deg, #f97316, #dc2626);
+    box-shadow: 0 4px 15px rgba(249, 115, 22, 0.4);
+}
+
+.theme-vibrant .btn-danger:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 20px rgba(249, 115, 22, 0.6);
+}
+
+/* Theme-specific scrollbar styles */
+.theme-dark ::-webkit-scrollbar {
+    width: 8px;
+}
+
+.theme-dark ::-webkit-scrollbar-track {
+    background: var(--bg-color);
+}
+
+.theme-dark ::-webkit-scrollbar-thumb {
+    background: var(--border-color);
+    border-radius: 4px;
+}
+
+.theme-dark ::-webkit-scrollbar-thumb:hover {
+    background: var(--text-muted);
+}
+
+.theme-vibrant ::-webkit-scrollbar {
+    width: 8px;
+}
+
+.theme-vibrant ::-webkit-scrollbar-track {
+    background: rgba(30, 41, 59, 0.5);
+}
+
+.theme-vibrant ::-webkit-scrollbar-thumb {
+    background: linear-gradient(45deg, #e11d48, #f59e0b);
+    border-radius: 4px;
+}
+
+.theme-vibrant ::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(45deg, #be185d, #ea580c);
+}
+
+/* High contrast adjustments for themes */
+@media (prefers-contrast: high) {
+    .theme-dark {
+        --text-color: #ffffff;
+        --bg-color: #000000;
+        --border-color: #ffffff;
+    }
+    
+    .theme-vibrant {
+        --text-color: #000000;
+        --border-color: #000000;
+    }
+}
+
+/* Print styles */
+@media print {
+    .theme-light,
+    .theme-dark,
+    .theme-vibrant {
+        --bg-color: white;
+        --text-color: black;
+        --card-bg: white;
+        --border-color: #ccc;
+    }
+    
+    .header-controls,
+    .theme-selector,
+    .language-selector {
+        display: none;
+    }
+}

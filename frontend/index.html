@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title data-i18n="landing.title">Expense Sharing App - Share, organize, and simplify your expenses</title>
+    <meta name="description" content="Modern multilanguage expense sharing application with multi-currency support">
+    
+    <!-- CSS Files -->
+    <link rel="stylesheet" href="css/landing.css">
+    <link rel="stylesheet" href="css/themes.css">
+    <link rel="stylesheet" href="css/responsive.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>💰</text></svg>">
+</head>
+<body class="theme-light">
+    <!-- Header -->
+    <header class="landing-header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <h1>💰 <span data-i18n="app.title">Expense Sharing App</span></h1>
+                </div>
+                
+                <div class="header-controls">
+                    <!-- Language Selector -->
+                    <div class="language-selector">
+                        <button id="lang-en" class="lang-btn active" data-lang="en" aria-label="English">EN</button>
+                        <button id="lang-es" class="lang-btn" data-lang="es" aria-label="Español">ES</button>
+                    </div>
+                    
+                    <!-- Theme Selector -->
+                    <div class="theme-selector">
+                        <button id="theme-light" class="theme-btn active" data-theme="light" aria-label="Light theme" title="Light Mode">☀️</button>
+                        <button id="theme-dark" class="theme-btn" data-theme="dark" aria-label="Dark theme" title="Dark Mode">🌙</button>
+                        <button id="theme-vibrant" class="theme-btn" data-theme="vibrant" aria-label="Vibrant theme" title="Vibrant Mode">🌈</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="landing-main">
+        <!-- Hero Section -->
+        <section class="hero">
+            <div class="container">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-i18n="landing.hero.title">
+                        Comparte, organiza y simplifica tus gastos en un solo lugar
+                    </h1>
+                    <div class="hero-actions">
+                        <a href="app.html" class="btn btn-primary btn-large" data-i18n="landing.hero.cta">
+                            Empieza ahora
+                        </a>
+                        <button class="btn btn-secondary btn-large" id="learn-more-btn" data-i18n="landing.hero.learn_more">
+                            Conoce más
+                        </button>
+                    </div>
+                </div>
+                <div class="hero-visual">
+                    <div class="hero-images">
+                        <div class="hero-image">
+                            <img src="https://images.unsplash.com/photo-1529156069898-49953e39b3ac?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                                 alt="Friends sharing a meal and enjoying time together" 
+                                 class="friends-image">
+                            <div class="image-overlay">
+                                <p class="overlay-text" data-i18n="landing.hero.image_text">
+                                    Comparte momentos, divide gastos
+                                </p>
+                            </div>
+                        </div>
+                        
+                        <div class="hero-image hero-image-secondary">
+                            <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                                 alt="People having lunch together and laughing" 
+                                 class="friends-image">
+                            <div class="image-overlay">
+                                <p class="overlay-text" data-i18n="landing.hero.image_text2">
+                                    Celebra sin preocupaciones
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features" id="features">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="landing.features.title">
+                        Todo lo que necesitas para gestionar gastos compartidos
+                    </h2>
+                    <p class="section-subtitle" data-i18n="landing.features.subtitle">
+                        Con una interfaz simple, moderna y accesible, administrar tus finanzas compartidas nunca fue tan fácil.
+                    </p>
+                </div>
+                
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">💱</div>
+                        <h3 class="feature-title" data-i18n="landing.features.currencies.title">
+                            Todas las monedas del mundo
+                        </h3>
+                        <p class="feature-description" data-i18n="landing.features.currencies.description">
+                            Elige la que prefieras y mantén tus cuentas claras sin importar dónde estés.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3 class="feature-title" data-i18n="landing.features.groups.title">
+                            Crea grupos
+                        </h3>
+                        <p class="feature-description" data-i18n="landing.features.groups.description">
+                            Invita a amigos, familiares o compañeros y lleva el control de los gastos compartidos.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">⚡</div>
+                        <h3 class="feature-title" data-i18n="landing.features.crud.title">
+                            CRUD completo
+                        </h3>
+                        <p class="feature-description" data-i18n="landing.features.crud.description">
+                            Agrega, edita o elimina grupos y gastos en cualquier momento.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🎨</div>
+                        <h3 class="feature-title" data-i18n="landing.features.themes.title">
+                            Personalización visual
+                        </h3>
+                        <p class="feature-description" data-i18n="landing.features.themes.description">
+                            Cambia entre modo claro, oscuro o vibrante con un solo clic en la esquina superior derecha.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🌍</div>
+                        <h3 class="feature-title" data-i18n="landing.features.multilang.title">
+                            Multilenguaje
+                        </h3>
+                        <p class="feature-description" data-i18n="landing.features.multilang.description">
+                            Disponible en español e inglés para mayor comodidad.
+                        </p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3 class="feature-title" data-i18n="landing.features.responsive.title">
+                            Diseño responsivo
+                        </h3>
+                        <p class="feature-description" data-i18n="landing.features.responsive.description">
+                            Funciona perfectamente en computadoras, tablets y móviles.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it Works Section -->
+        <section class="how-it-works" id="how-it-works">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title" data-i18n="landing.how_it_works.title">
+                        ¿Cómo funciona?
+                    </h2>
+                    <p class="section-subtitle" data-i18n="landing.how_it_works.subtitle">
+                        En solo 3 pasos simples tendrás tus gastos organizados
+                    </p>
+                </div>
+                
+                <div class="steps">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3 class="step-title" data-i18n="landing.how_it_works.step1.title">
+                                Crea un grupo
+                            </h3>
+                            <p class="step-description" data-i18n="landing.how_it_works.step1.description">
+                                Invita a las personas con las que compartirás gastos
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3 class="step-title" data-i18n="landing.how_it_works.step2.title">
+                                Agrega gastos
+                            </h3>
+                            <p class="step-description" data-i18n="landing.how_it_works.step2.description">
+                                Registra cada gasto y la aplicación lo dividirá automáticamente
+                            </p>
+                        </div>
+                    </div>
+                    
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3 class="step-title" data-i18n="landing.how_it_works.step3.title">
+                                Mantén el balance
+                            </h3>
+                            <p class="step-description" data-i18n="landing.how_it_works.step3.description">
+                                Ve quién debe qué y mantén las cuentas claras
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="cta">
+            <div class="container">
+                <h2 class="cta-title" data-i18n="landing.cta.title">
+                    ¿Listo para simplificar tus gastos compartidos?
+                </h2>
+                <p class="cta-subtitle" data-i18n="landing.cta.subtitle">
+                    Únete a miles de usuarios que ya organizan sus finanzas de manera inteligente
+                </p>
+                <a href="app.html" class="btn btn-primary btn-large" data-i18n="landing.cta.button">
+                    Comenzar gratis
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 class="footer-title">💰 Expense Sharing App</h3>
+                    <p class="footer-description" data-i18n="landing.footer.description">
+                        La forma más simple de dividir gastos con amigos y familia.
+                    </p>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle" data-i18n="landing.footer.product">Producto</h4>
+                    <ul class="footer-links">
+                        <li><a href="app.html" data-i18n="landing.footer.app">Aplicación</a></li>
+                        <li><a href="#" data-i18n="landing.footer.features">Características</a></li>
+                        <li><a href="#" data-i18n="landing.footer.pricing">Precios</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle" data-i18n="landing.footer.support">Soporte</h4>
+                    <ul class="footer-links">
+                        <li><a href="#" data-i18n="landing.footer.help">Ayuda</a></li>
+                        <li><a href="#" data-i18n="landing.footer.contact">Contacto</a></li>
+                        <li><a href="#" data-i18n="landing.footer.faq">FAQ</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4 class="footer-subtitle" data-i18n="landing.footer.social">Síguenos</h4>
+                    <div class="social-links">
+                        <a href="#" aria-label="Twitter">🐦</a>
+                        <a href="#" aria-label="Facebook">📘</a>
+                        <a href="#" aria-label="Instagram">📷</a>
+                        <a href="#" aria-label="LinkedIn">💼</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p data-i18n="landing.footer.copyright">
+                    © 2024 Expense Sharing App. Todos los derechos reservados.
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/i18n.js"></script>
+    <script src="js/themes.js"></script>
+    <script src="js/landing.js"></script>
+</body>
+</html>
